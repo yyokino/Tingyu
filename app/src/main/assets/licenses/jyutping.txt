@@ -1,0 +1,17 @@
+听屿离线粤拼词表
+
+字音与词组由粤语计算语言学基础建设组 CanCLID 开发维护。
+Rime Cantonese / 粤拼词库 2026.12.28
+https://github.com/rime/rime-cantonese/tree/7c38d08310ffafe8d408942cc3d1bd6719e7a9d1
+https://github.com/CanCLID/rime-cantonese-upstream
+使用 jyut6ping3.chars.dict.yaml 和 jyut6ping3.words.dict.yaml。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 见 RIME-LICENSE.txt。
+
+简繁字形来自 OpenCC，作者 BYVoid 和 OpenCC 贡献者。
+https://github.com/BYVoid/OpenCC/tree/ver.1.1.9/data/dictionary
+使用 STCharacters.txt 和 TSCharacters.txt。Apache 2.0 见 OPENCC-LICENSE.txt。
+
+听屿使用 scripts/build-jyutping.py 筛选字音与四字以内的词组，去声调，按权重选音，
+添加简体映射，去掉能按短词或单字生成的重复读音，转换为 jyutping.tsv。
+生成方式为将这四个原始文件放在同一目录，运行 python scripts/build-jyutping.py 目录。
+仅用于辅助跟唱。演唱时的实际读音可能与自动推断不同。
